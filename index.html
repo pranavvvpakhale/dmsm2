@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Spark Electronics Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Spark Electronics</div>
+
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Welcome to Spark Electronics Store</h1>
+      <p>Best electronics at affordable prices</p>
+    </div>
+
+    <div class="products">
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+        />
+        <h3>Headphones</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Headphones')">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12" />
+        <h3>Smart Watch</h3>
+        <p>₹3999</p>
+        <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1580894908361-967195033215"
+        />
+        <h3>Laptop</h3>
+        <p>₹49999</p>
+        <button onclick="addToCart('Laptop')">Add to Cart</button>
+      </div>
+    </div>
+
+    <footer>© 2026 Spark Electronics Store</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
